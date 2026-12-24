@@ -1,36 +1,40 @@
 # Furniture Database
 
-A Django project connected to PostgreSQL for managing furniture data.
-
-## Features
-
-- Category and Product models
-- Foreign key relationships
-- PostgreSQL database
-- Django migrations
-- Product filtering by category and price
+I used Django and PostgreSQL to store furniture products. Each product belongs to one category.
 
 ## Setup
 
-Install dependencies with pip install -r requirements.txt.
+Create a local PostgreSQL database and a user who owns it. In this folder, create a private `.env` file with `DB_NAME`, `DB_USER`, `DB_PASSWORD` and `SECRET_KEY`.
 
-Create a PostgreSQL database and user.
+```bash
+python3 -m venv .venv
+source .venv/bin/activate
+python -m pip install -r requirements.txt
+python manage.py migrate
+python manage.py seed_products
+python manage.py runserver
+```
 
-Add DB_NAME, DB_USER, DB_PASSWORD and SECRET_KEY to a local .env file.
+## Sample data
 
-Run python manage.py migrate.
+| Product | Category | Price in SAR |
+| --- | --- | ---: |
+| Sofa | Living Room | 1500 |
+| Chair | Office | 450 |
+| Table | Living Room | 800 |
 
-Run python manage.py runserver.
+The command checks the product name and category before adding a row. Running it again keeps any price changes.
 
-## Example Routes
+## Try the filters
 
-- /products/
-- /products/?category=Office
-- /products/?max_price=1000
-- /products/1/
+- Open `/products/` to see the products in price order.
+- Open `/products/?category=Office` to see the chair.
+- Open `/products/?max_price=1000` to see the chair and table.
 
-## What I Learned
+## Tests
 
-I learned how to connect Django to PostgreSQL.
+Run `python manage.py test catalog` with a local PostgreSQL user that can create a test database.
 
-I practiced creating models, applying migrations and querying data using Django ORM.
+## What I learned
+
+I learned how to link products to categories with a foreign key. I used `get_or_create` to avoid adding the same sample product twice.
