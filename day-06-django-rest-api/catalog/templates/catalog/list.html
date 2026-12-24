@@ -1,0 +1,12 @@
+<h1>Furniture Products</h1>
+<a href="{% url 'catalog:create' %}">Add product</a>
+<ul>
+{% for product in products %}
+  <li>
+    <a href="{% url 'catalog:detail' product.pk %}">{{ product.name }}</a>
+    - {{ product.price }} SAR
+  </li>
+{% empty %}
+  <li>No products yet.</li>
+{% endfor %}
+</ul>

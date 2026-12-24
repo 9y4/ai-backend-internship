@@ -1,0 +1,15 @@
+# AI Backend Internship
+
+I started with a small furniture inventory in Python. I then used Django to store products in PostgreSQL and let users manage them through a website and an API.
+
+Each folder has its own code and instructions. To try the latest version, start with [Day 7](day-07-authentication/).
+
+| Day | Task | What I worked on |
+| --- | --- | --- |
+| 01 | [Furniture inventory](day-01-furniture-inventory/) | I added a menu to list, add, search for and remove products. |
+| 02 | [Product filters](day-02-product-filter/) | I filtered a JSON file by category, price and availability. |
+| 03 | [Django basics](day-03-django-basics/) | I built routes for the home page, product list and product details. |
+| 04 | [PostgreSQL](day-04-django-postgresql/) | I linked products to categories and queried them by price. |
+| 05 | [Product forms](day-05-django-crud/) | I added forms to manage products and check the name, price and stock. |
+| 06 | [Product API](day-06-django-rest-api/) | I used Django REST Framework to read and update products with JSON. |
+| 07 | [Login and permissions](day-07-authentication/) | I kept the catalog public and required login to change products. |

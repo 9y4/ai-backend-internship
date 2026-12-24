@@ -1,0 +1,6 @@
+[
+  {"name": "Sofa", "category": "Living Room", "price": 1500, "available": true},
+  {"name": "Chair", "category": "Office", "price": 450, "available": true},
+  {"name": "Desk", "category": "Office", "price": 900, "available": false},
+  {"name": "Table", "category": "Living Room", "price": 800, "available": true}
+]
