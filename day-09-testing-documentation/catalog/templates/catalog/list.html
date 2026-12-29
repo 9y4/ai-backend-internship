@@ -1,0 +1,21 @@
+<h1>Furniture Products</h1>
+{% if user.is_authenticated %}
+  <p>Signed in as {{ user.username }}</p>
+  <form method="post" action="{% url 'rest_framework:logout' %}">
+    {% csrf_token %}
+    <button type="submit">Log out</button>
+  </form>
+  <a href="{% url 'catalog:create' %}">Add product</a>
+{% else %}
+  <a href="{% url 'rest_framework:login' %}?next=/">Log in to manage products</a>
+{% endif %}
+<ul>
+{% for product in products %}
+  <li>
+    <a href="{% url 'catalog:detail' product.pk %}">{{ product.name }}</a>
+    - {{ product.price }} SAR
+  </li>
+{% empty %}
+  <li>No products yet.</li>
+{% endfor %}
+</ul>
