@@ -2,7 +2,7 @@
 
 I started with a small furniture inventory in Python. I then used Django to store products in PostgreSQL and let users manage them through a website and an API.
 
-Each folder has its own code and instructions. To try the latest version, start with [Day 9](day-09-testing-documentation/).
+Each folder has its own code and instructions. To try the latest version, start with [Day 10](day-10-furniture-hub/).
 
 | Day | Task | What I worked on |
 | --- | --- | --- |
@@ -15,3 +15,4 @@ Each folder has its own code and instructions. To try the latest version, start 
 | 07 | [Login and permissions](day-07-authentication/) | I kept the catalog public and required login to change products. |
 | 08 | [Filters, pagination and suppliers](day-08-filtering-pagination/) | I filtered the catalog, split the results into pages and checked stock with a mock supplier. |
 | 09 | [Testing and API documentation](day-09-testing-documentation/) | I tested the product routes and wrote examples of successful requests and errors. |
+| 10 | [Furniture Hub](day-10-furniture-hub/) | I combined product search, login and stock filters to suggest furniture within a budget. |
